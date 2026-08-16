@@ -1,0 +1,6 @@
+{
+  "name": "Gemma Offline AI Studio",
+  "description": "Gemmaモデルをブラウザ内でWebGPU/WebLLMを利用してローカル・オフライン実行する完全プライベートAIチャット＆ツールアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
